@@ -1,0 +1,57 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #e4ebf6; background: #101725; font-synthesis: none;
+  line-height: 1.5; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(940px, 100%); margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 2rem) 2rem; }
+.top { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; color: #e2e8f0; font-weight: 650; }
+.mark { background: #7de6bd; color: #06241a; font-weight: 900; border-radius: .65rem; width: 2.4rem; height: 2.4rem; display: grid; place-items: center; }
+small { color: #9fb1c6; font-weight: 400; }
+.badge { color: #a7f3d0; border: 1px solid #406a63; background: #142a2a; font-size: .68rem; padding: .25rem .55rem; border-radius: 999px; letter-spacing: .075em; font-weight: 750; }
+.top > .badge { margin-inline-start: auto; }
+.hero { padding: clamp(2rem, 7vw, 4.5rem) 0 1.1rem; }
+.eyebrow { color: #8bd9bf; font-size: .72rem; letter-spacing: .14em; font-weight: 750; margin: 0; }
+h1 { font-size: clamp(2.15rem, 6vw, 3.8rem); margin: .4rem 0 1rem; letter-spacing: -.045em; line-height: 1.04; }
+.hero > p:last-child { color: #b4c3d6; max-width: 46rem; font-size: 1.06rem; }
+.section { border: 1px solid #35445c; background: #162133; padding: clamp(.85rem, 3vw, 1.4rem); border-radius: 1rem; margin-block: 1rem; }
+.section-head { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; margin-bottom: 1rem; }
+h2 { font-size: 1.3rem; margin: .15rem 0; letter-spacing: -.02em; }
+.section-head code { color: #9fb1c6; font-size: .78rem; }
+.samples, .verify-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.sample, .expectation { background: #101a2a; border: 1px solid #304158; border-radius: .8rem; padding: 1rem; min-width: 0; }
+.sample-top { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; justify-content: space-between; }
+.region { font-weight: 750; }
+.ids, .filename { color: #c4d2e7; font-family: ui-monospace, monospace; overflow-wrap: anywhere; }
+.filename { font-size: .8rem; margin-bottom: 1rem; color: #97acc7; }
+button, select, input { font: inherit; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #facc15; outline-offset: 3px; }
+.primary { cursor: pointer; border: 0; border-radius: .6rem; background: #89edc4; color: #092d23; font-weight: 750; width: 100%; padding: .7rem .75rem; min-height: 44px; }
+.primary span { float: inline-end; }
+.primary:disabled { background: #35465a; color: #bfcedd; cursor: not-allowed; }
+label { font-weight: 650; display: block; margin-bottom: .35rem; }
+select, input[type=file] { color: #e4ebf6; background: #0e1725; padding: .65rem; width: 100%; min-width: 0; border: 1px solid #495d77; border-radius: .5rem; margin-bottom: 1rem; }
+input::file-selector-button { font: inherit; padding: .35rem; margin-inline-end: .5rem; }
+.hint { color: #afc0d5; font-size: .86rem; overflow-wrap: anywhere; }
+dl { margin-bottom: 0; }
+dt { color: #a3b6cd; font-size: .76rem; margin-top: .65rem; }
+dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.hash { font-family: ui-monospace, monospace; font-size: .8rem; }
+.result { border-top: 1px solid #35445c; margin-top: 1.2rem; }
+.pass { color: #a7f3d0; }
+.fail { color: #ffb4b1; }
+.checks { margin: 0; padding: 0; list-style: none; }
+.checks li { display: grid; grid-template-columns: auto minmax(5rem, 8rem) minmax(0, 1fr); align-items: baseline; gap: .7rem; border-top: 1px solid #2b3a51; padding: .65rem 0; }
+.pill { font-size: .72rem; font-weight: 800; border: 1px solid currentColor; border-radius: 999px; padding: .1rem .45rem; }
+.detail { color: #c4d2e7; font-family: ui-monospace, monospace; font-size: .78rem; overflow-wrap: anywhere; }
+.note { border: 1px dashed #49677b; padding: 1rem 1.25rem; border-radius: .9rem; }
+.note h3 { margin: 0; font-size: 1rem; }
+.note p { color: #b7c8dc; margin: .5rem 0 0; }
+footer { margin-top: 2rem; color: #98adc4; font-size: .8rem; }
+@media (max-width: 590px) {
+  .samples, .verify-grid { grid-template-columns: minmax(0, 1fr); }
+  .top > .badge { margin-inline-start: 0; }
+  .checks li { grid-template-columns: auto 1fr; }
+  .checks .detail { grid-column: 2; }
+}

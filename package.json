@@ -1,0 +1,28 @@
+{
+  "name": "download-contract",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A local test lab for checking the contents and identity of CSV exports.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/unit.test.ts",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:browser": "playwright test"
+  },
+  "engines": { "node": ">=24" },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}
